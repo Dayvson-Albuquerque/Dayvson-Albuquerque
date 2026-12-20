@@ -5,7 +5,7 @@
   </h1>
   
   <p align="center">
-   I'm a fullstack developer and I'm always looking to develop professionally.
+   I'm a Engeneering student and I'm always looking to develop professionally.
   </p> 
 </div>
 
